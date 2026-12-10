@@ -3,7 +3,7 @@
  "package": "prosemirror",
  "version": "1.0.0",
  "title": "مكتبة prosemirror للغة APL",
- "description": "مكتبة prosemirror للغة APL. كلمات عربية للغة APL تلف حزمة prosemirror.",
+ "description": "تحرير تعاوني للمستندات بأسماء عربية: النموذج والفروق والتحويلات.",
  "entry": "prosemirror_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
